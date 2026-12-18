@@ -25,7 +25,6 @@ I'm a **DevOps Engineer** with **~3 years of hands-on experience** building and 
 
 Most of my day-to-day production work lives in private enterprise GitLab instances — migrating legacy Jenkins setups to modular GitLab CI/CD, running multi-AZ **Amazon EKS** and on-prem **Rancher RKE2** clusters, enforcing compliance-grade supply-chain security, and building AI-assisted engineering workflows. My public GitHub showcases the same engineering discipline across containerization, security-gated CI/CD, and microservice architecture.
 
-- **Certification:** AWS Certified Solutions Architect – Associate
 - **Open to:** DevOps · Cloud · DevSecOps · SRE · Platform · Release Engineering roles
 - **Locations:** Chennai, Bangalore, Hyderabad, Coimbatore (India)
 
@@ -53,6 +52,7 @@ Most of my day-to-day production work lives in private enterprise GitLab instanc
 
 | Project | Engineering & DevOps Focus | Stack & Links |
 | :--- | :--- | :--- |
+| **[rentify](https://github.com/ajaychakravarthyg/rentify)** | **Full-stack DevSecOps CI/CD & supply-chain pipeline**: Gitleaks secret scanning, Hadolint Dockerfile linting, Trivy IaC + container CVE gates (SARIF → Security tab), PostGIS integration tests, Docker Compose + Playwright E2E suite, non-root runtime verification, CycloneDX SBOMs, GHCR publishing, and **SLSA build provenance attestation**. | `GitHub Actions` `Trivy` `Gitleaks` `Hadolint` `SBOM` `SLSA` `PostGIS` `FastAPI` `React` `Docker` |
 | **[weather-forecast-app](https://github.com/ajaychakravarthyg/weather-forecast-app)** | **Build-once, scan-before-push DevSecOps CI/CD**: builds container images locally, runs **Trivy** (`CRITICAL/HIGH`) CVE gates, publishes **SARIF** to GitHub Security, generates **CycloneDX SBOM** artifacts, and pushes the exact scanned bytes to **GHCR** only after passing. Includes weekly scheduled CVE rescans and Docker Compose + Nginx reverse proxy. | `GitHub Actions` `Trivy` `SBOM` `GHCR` `Docker` `FastAPI` `React` · **[Live Demo](https://weather-forecast-app-orcin-phi.vercel.app)** |
 | **[Booking-App (Staylo)](https://github.com/ajaychakravarthyg/Booking-App)** | **3-tier, 5-microservice hotel booking platform** with edge JWT verification, Spring Cloud Gateway + Eureka service discovery, circuit breakers, concurrency-safe PostgreSQL availability locking, Docker Compose orchestration, and `Makefile` workflow automation. | `Docker Compose` `Spring Cloud` `Java 21` `PostgreSQL 16` `React 18` `Makefile` |
 | **[ajaychakravarthyg.github.io](https://github.com/ajaychakravarthyg/ajaychakravarthyg.github.io)** | **Zero-dependency DevOps portfolio** with automated **GitHub Actions → GitHub Pages** deployment, light/dark theme persistence, structured Schema.org metadata, and downloadable CV. | `GitHub Actions` `GitHub Pages` `HTML/CSS` · **[Live Site](https://ajaychakravarthyg.github.io/)** |

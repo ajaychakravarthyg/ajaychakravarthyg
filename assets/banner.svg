@@ -68,14 +68,14 @@
       <text x="565" y="199" fill="#DCE6F7" text-anchor="middle">Docker</text>
     </g>
 
-    <!-- Right Credential & Highlights Column -->
-    <!-- AWS SAA Card -->
+    <!-- Right Production Focus & Highlights Column -->
+    <!-- Core Ops Card -->
     <rect x="636" y="28" width="230" height="72" rx="12" fill="#131E31" stroke="#2A3C5B" stroke-width="1"/>
-    <rect x="650" y="43" width="42" height="42" rx="9" fill="#232F3E" stroke="#3B4D63"/>
-    <text x="671" y="69" fill="#FF9900" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" text-anchor="middle">AWS</text>
-    <text x="704" y="59" fill="#F1F5FB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">AWS Certified</text>
-    <text x="704" y="75" fill="#9FB0CB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5">Solutions Architect</text>
-    <text x="704" y="90" fill="#FF9900" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">ASSOCIATE</text>
+    <rect x="650" y="43" width="42" height="42" rx="9" fill="#16264A" stroke="#2C4A82"/>
+    <text x="671" y="69" fill="#6EA0FF" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="800" text-anchor="middle">K8s</text>
+    <text x="704" y="59" fill="#F1F5FB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Cloud &amp; GitOps</text>
+    <text x="704" y="75" fill="#9FB0CB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5">AWS EKS · Rancher RKE2</text>
+    <text x="704" y="90" fill="#3CCB95" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">ARGO CD · DEVSECOPS</text>
 
     <!-- Career Snapshot Card -->
     <rect x="636" y="112" width="230" height="96" rx="12" fill="#131E31" stroke="#2A3C5B" stroke-width="1"/>
